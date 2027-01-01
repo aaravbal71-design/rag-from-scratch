@@ -1,7 +1,7 @@
 import sys
 from load import load_pdf
 
-def chunk_text(text, size=150, overlap=30):
+def chunk_text(text, size=60, overlap=15):
     words = text.split()                  # cut text into words
     chunks = []
     start = 0
